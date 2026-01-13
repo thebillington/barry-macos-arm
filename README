@@ -1,3 +1,23 @@
+This is a fork of the Barry application suite found at: [https://github.com/NetDirect/barry](https://github.com/NetDirect/barry)
+
+The software has been updated to run on Apple Silicone Mac, which required very few changes.
+
+You need Xcode Tools installed to build:
+
+```
+./buildgen.sh
+
+export CC=/usr/bin/clang
+export CXX=/usr/bin/clang++
+export CXXFLAGS="-std=c++11 -D_DARWIN_C_SOURCE $CXXFLAGS"
+
+./configure --disable-gui --disable-dependency-tracking
+make
+```
+
+Once you have built, you will find many of the useful tools in the tools directory. You can also go to the `tags` in this repository and download standalone versions of each tool, built for Apple Silicone on an M1 Macbook Pro.
+
+**BELOW IS THE ORIGINAL README**
 
 ******************************************************************************
 *  CAUTION: This is unofficial software, based on reverse engineering the    *
