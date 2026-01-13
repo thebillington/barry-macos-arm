@@ -24,7 +24,7 @@
 
 #include <iostream>
 #include <iomanip>
-#include <tr1/memory>
+#include <memory>
 #include <string>
 #include <vector>
 #include <map>

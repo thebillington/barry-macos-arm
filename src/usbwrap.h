@@ -27,7 +27,7 @@
 #include "dll.h"
 
 #include <memory>
-#include <tr1/memory>
+#include <memory>
 #include <vector>
 #include <map>
 #include "error.h"
@@ -81,7 +81,7 @@ class DeviceIDImpl;
 class BXEXPORT DeviceID
 {
 public:
-	std::tr1::shared_ptr<DeviceIDImpl> m_impl;
+	std::shared_ptr<DeviceIDImpl> m_impl;
 public:
 	// Takes ownership of impl
 	DeviceID(DeviceIDImpl* impl = NULL);

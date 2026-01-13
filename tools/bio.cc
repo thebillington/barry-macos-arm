@@ -34,7 +34,7 @@
 #include <vector>
 #include <algorithm>
 #include <stdexcept>
-#include <tr1/memory>
+#include <memory>
 #include <strings.h>
 #include <unistd.h>
 

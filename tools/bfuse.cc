@@ -30,7 +30,7 @@
 #include <string>
 #include <stdexcept>
 #include <memory>
-#include <tr1/memory>
+#include <memory>
 #include <errno.h>
 #include <sys/types.h>
 #include <fcntl.h>

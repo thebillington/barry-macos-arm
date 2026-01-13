@@ -143,7 +143,7 @@ bool JDWServer::Start()
 	}
 
 	// Bind
-	rc = bind(sockfd, (struct sockaddr *) &sad, sizeof(sad));
+	rc = ::bind(sockfd, (struct sockaddr *) &sad, sizeof(sad));
 
 	if (rc < 0) {
 		int code = errno;

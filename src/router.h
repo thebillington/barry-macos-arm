@@ -25,7 +25,7 @@
 #include "dll.h"
 #include <stdint.h>
 #include <map>
-#include <tr1/memory>
+#include <memory>
 #include <stdexcept>
 #include <pthread.h>
 #include "dataqueue.h"
@@ -73,7 +73,10 @@ public:
 		virtual ~SocketDataHandler();
 	};
 
-	typedef std::tr1::shared_ptr<SocketDataHandler> SocketDataHandlerPtr;
+	typedef std::shared_ptr<SocketDataHandler> SocketDataHandlerPtr;
+
+	struct QueueEntry;
+	typedef std::shared_ptr<QueueEntry> QueueEntryPtr;
 
 	// Simple wrapper template class for SocketDataHandler which provides a basic data recieved callback
 	template<typename T> class SimpleSocketDataHandler : public SocketDataHandler
@@ -102,7 +105,6 @@ public:
 			, m_type(t)
 			{}
 	};
-	typedef std::tr1::shared_ptr<QueueEntry>	QueueEntryPtr;
 	typedef uint16_t				SocketId;
 	typedef std::map<SocketId, QueueEntryPtr>	SocketQueueMap;
 
